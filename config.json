@@ -27,11 +27,11 @@
     "enable": false
   },
   "adminOnly": {
-    "enable": true,
+    "enable": false,
     "ignoreCommand": []
   },
   "adminBot": [
-    "61596233324912",
+    "61571208516807",
     ""
   ],
   "reactUnsend": {
