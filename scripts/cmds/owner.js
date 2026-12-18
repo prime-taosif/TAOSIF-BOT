@@ -15,14 +15,14 @@ module.exports = {
  const fs = require("fs-extra");
  const path = require("path");
 
- const photo = "https://i.ibb.co.com/C5jq0K4g/20261126-211440.jpg";
+ const photo = "https://ibb.co.com/ZRkX33Cx/61571208516807.jpg";
 
  const msg =
 `┏━━━ 👑 𝗢𝗪𝗡𝗘𝗥 ━━━━┓
 ┃
-┣ 👤 𝗡𝗮𝗺𝗲 : 𝗠𝗼𝗵𝗮𝗺𝗺𝗮𝗱 𝗠𝗮𝗿𝘂𝗳
-┣ 🧸 𝗡𝗶𝗰𝗸 : 𝗠𝗮𝗿𝘂𝗳
-┣ 🎂 𝗔𝗴𝗲 : 𝟭𝟲
+┣ 👤 𝗡𝗮𝗺𝗲 :𝙿𝚁𝙸𝙼𝙴~𝚃𝙰𝙾𝚂𝙸𝙵
+┣ 🧸 𝗡𝗶𝗰𝗸 : Taosif
+┣ 🎂 𝗔𝗴𝗲 : 𝟭𝟲+
 ┣ 💼 𝗣𝗿𝗼𝗳𝗲𝘀𝘀𝗶𝗼𝗻 : 𝗦𝘁𝘂𝗱𝗲𝗻𝘁
 ┣ 📚 𝗦𝘁𝘂𝗱𝘆 : 𝗦𝗲𝗰𝗿𝗲𝘁
 ┣ 💘 𝗥𝗲𝗹𝗮𝘁𝗶𝗼𝗻 : 𝗦𝗶𝗻𝗴𝗹𝗲
@@ -30,7 +30,7 @@ module.exports = {
 ┃
 ┣━━━ ☎️ 𝗖𝗢𝗡𝗡𝗘𝗖𝗧 ━━━
 ┃
-┣ 📘 𝗙𝗯 : Mohammad Maruf
+┣ 📘 𝗙𝗯 : 𝙿𝚁𝙸𝙼𝙴~𝚃𝙰𝙾𝚂𝙸𝙵
 ┣ 💻 𝗚𝗛 : github.com/MaRuFx7
 ┣ 💚 𝗪𝗽 : wa.me/maruf_1718
 ┃
