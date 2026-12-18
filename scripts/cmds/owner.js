@@ -15,7 +15,7 @@ module.exports = {
  const fs = require("fs-extra");
  const path = require("path");
 
- const photo = "https://ibb.co.com/ZRkX33Cx/61571208516807.jpg";
+ const photo = "https://ibb.co.com/ZRkX33Cx/61571208516807".jpg";
 
  const msg =
 `┏━━━ 👑 𝗢𝗪𝗡𝗘𝗥 ━━━━┓
@@ -31,8 +31,8 @@ module.exports = {
 ┣━━━ ☎️ 𝗖𝗢𝗡𝗡𝗘𝗖𝗧 ━━━
 ┃
 ┣ 📘 𝗙𝗯 : 𝙿𝚁𝙸𝙼𝙴~𝚃𝙰𝙾𝚂𝙸𝙵
-┣ 💻 𝗚𝗛 : github.com/MaRuFx7
-┣ 💚 𝗪𝗽 : wa.me/maruf_1718
+┣ 💻 𝗚𝗛 : 
+┣ 💚 𝗪𝗽 : 
 ┃
 ┗━━━━━━━━━━━━━━━━┛`;
 
